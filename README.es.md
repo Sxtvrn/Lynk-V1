@@ -27,7 +27,11 @@ Cohete de 83 cm, 56 mm de diámetro y 868 g con ordenador de vuelo propio, siste
 
 ## Arquitectura
 
-- **Mecánica** (`hardware/mechanical/`): fuselaje impreso en 3D, ojiva ojival, 4 aletas, soporte de motor impreso y tubos unidos con bulkheads. Eyección propia con servo y muelles sobre la ojiva. En vuelo no se usó ninguna carga de eyección: las piezas "ejection charge" del CAD son de una prueba en tierra de lo que haría la carga de eyección del propio motor tras consumirse.. Ensamblaje final en STEP (`cad/CONJUNTO COHETE COMPLETO.stp`) y en Solid Edge, planos, piezas del ensamblaje y STL. Masa total: 868 g (cifra del autor).
+![Arquitectura del sistema LYNK](docs/diagrams/architecture.svg)
+
+*Fuente editable: [`docs/diagrams/architecture.drawio`](docs/diagrams/architecture.drawio) (se abre con draw.io / diagrams.net).*
+
+- **Mecánica** (`hardware/mechanical/`): fuselaje impreso en 3D, ojiva ojival, 4 aletas, soporte de motor impreso y tubos unidos con bulkheads. Eyección propia con servo y muelles sobre la ojiva. En vuelo no se usó ninguna carga de eyección: las piezas "ejection charge" del CAD son de una prueba en tierra de lo que haría la carga de eyección del propio motor tras consumirse. Ensamblaje final en STEP (`cad/CONJUNTO COHETE COMPLETO.stp`) y en Solid Edge, planos, piezas del ensamblaje y STL. Masa total: 868 g (cifra del autor).
 - **Aviónica** (`hardware/pcb/`): Arduino Nano en una PCB propia through-hole (EasyEDA) con barómetro BMP280 (I2C 0x76), IMU MPU6050 y radio nRF24L01. Servo en el pin 3. La actitud (roll y pitch) sale de un filtro complementario (0,98 giróscopo / 0,02 acelerómetro). **El apogeo lo detecta el barómetro**: salta cuando la altura cae 5 m respecto al máximo.
 
 ![Placa de aviónica montada](media/pcb_assembled.jpg)
@@ -64,7 +68,7 @@ OpenRocket (`simulation/lynk.ork`), Solid Edge o los STL, EasyEDA (importar los 
 
 Código: MIT ([`LICENSE`](LICENSE)). Documentación, diseños, datos y medios: CC BY 4.0 ([`LICENSE-DOCS.md`](LICENSE-DOCS.md)). El material de terceros (fuentes, librerías) mantiene su licencia.
 
-Autor: Alejandro Ariza ([Sxtvrn](https://github.com/Sxtvrn)), Coheteros US.
+Autor: Alejandro Ariza ([Sxtvrn](https://github.com/Sxtvrn)).
 
 - Correo: ariser.contacta@gmail.com
 - LinkedIn: [alejandro-ariza-serrano](https://www.linkedin.com/in/alejandro-ariza-serrano-280824401)

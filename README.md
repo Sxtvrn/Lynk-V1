@@ -27,15 +27,9 @@ An 83 cm, 56 mm diameter, 868 g model rocket with a custom flight computer, a cu
 
 ## System architecture
 
-```
- ┌──────────────── rocket ────────────────┐         nRF24L01          ┌──── ground ────┐        USB serial        ┌──────────────┐
- │ BMP280 ─┐                              │   channel 2, 250 kbps,    │ nRF24L01       │                          │  Processing   │
- │ MPU6050 ┼─ I2C ─ Arduino Nano ─ servo  │ ◄──── 0 dBm, RadioHead ──►│ Arduino        │ ◄──────────────────────► │  ground       │
- │ nRF24L01┘          (pin 3, ejection)   │  telemetry / commands     │ (+NeoPixel     │  telemetry / commands    │  station      │
- └────────────────────────────────────────┘                           │  countdown,    │                          └──────────────┘
-        (second Arduino Nano on the board receives the serial stream by UART and logs it to the SD card)           │  igniter out)  │
-                                                                      └────────────────┘
-```
+![LYNK system architecture](docs/diagrams/architecture.svg)
+
+*Editable source: [`docs/diagrams/architecture.drawio`](docs/diagrams/architecture.drawio) (open with draw.io / diagrams.net).*
 
 ### Mechanical (`hardware/mechanical/`)
 - Airframe in 3D-printed PETG/PLA (materials per the OpenRocket model), ogive nose cone, 4 fins, 3D-printed motor mount and rings, tube sections joined by bulkheads.
@@ -104,7 +98,7 @@ Reproduce the plot and the summary table: `python data/analyze_flights.py` (need
 
 Code: MIT ([`LICENSE`](LICENSE)). Documentation, designs, data and media: CC BY 4.0 ([`LICENSE-DOCS.md`](LICENSE-DOCS.md)). Third-party material (fonts, libraries) keeps its own license.
 
-Author: Alejandro Ariza ([Sxtvrn](https://github.com/Sxtvrn)), Coheteros US.
+Author: Alejandro Ariza ([Sxtvrn](https://github.com/Sxtvrn)).
 
 - Email: ariser.contacta@gmail.com
 - LinkedIn: [alejandro-ariza-serrano](https://www.linkedin.com/in/alejandro-ariza-serrano-280824401)
