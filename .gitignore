@@ -1,0 +1,23 @@
+# Carpeta local de revisión (no se publica)
+_revisar/
+
+# Vídeos: se enlazan desde YouTube
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp
+~$*
+.vscode/
+.idea/
