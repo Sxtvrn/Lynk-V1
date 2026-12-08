@@ -1,6 +1,6 @@
 # LYNK
 
-An 83 cm, 56 mm diameter, 868 g model rocket with a custom flight computer, a custom parachute-ejection mechanism and a real-time ground station. Built and flown twice on a commercial TSP F35 motor (first-year project, 2024-2025).
+An 83 cm, 56 mm diameter, 868 g model rocket with a custom flight computer, a custom parachute-ejection mechanism and a real-time ground station. Built and flown twice on a commercial COTS motor (first-year project, 2024-2025).
 
 ![LYNK on the launch pad](media/lynk_launch_pad.jpg)
 
